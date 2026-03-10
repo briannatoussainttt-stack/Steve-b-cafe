@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+ <meta name="description" content="Steve B Waterfront Cafe website: Fort Myers waterfront dining with menu, hours, map, and contact info. Great food & cold beer. Simple business site.">
+ <meta name="keywords" content="Cafe, Restaurant, food, beer, waterfront">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Steve B Waterfront Cafe</title>
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+:root{
+--brown:#5a3b1c;
+--tan:#d9c3a1;
+--cream:#f5efe6;
+--accent:#a46a2a;
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family: "Trebuchet MS", sans-serif;
+background:var(--cream);
+color:#333;
+line-height:1.6;
+}
+/* HEADER */
+header{
+background:var(--brown);
+color:white;
+padding:20px;
+position:sticky;
+top:0;
+z-index:999;
+}
+.logo{
+font-size:28px;
+font-weight:bold;
+letter-spacing:1px;
+}
+nav{
+margin-top:10px;
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+/* FUN BUTTON STYLE */
+.nav-btn{
+position:relative;
+padding:10px 18px;
+border:2px solid var(--tan);
+color:white;
+text-decoration:none;
+font-weight:bold;
+overflow:hidden;
+transition:.3s;
+}
+.nav-btn::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:var(--tan);
+transition:.4s;
+z-index:-1;
+}
+.nav-btn:hover::before{
+left:0;
+}
+.nav-btn:hover{
+color:var(--brown);
+}
+/* HERO */
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url("https://s3-media0.fl.yelpcdn.com/bphoto/CB7VCJDzyQw_1IXcD0OEAw/348s.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+.hero p{
+font-size:22px;
+font-style:italic;
+}
+/* SECTIONS */
+section{
+padding:60px 20px;
+max-width:1000px;
+margin:auto;
+}
+section h2{
+color:var(--brown);
+margin-bottom:15px;
+font-size:32px;
+}
+/* ABOUT */
+.about p{
+margin-bottom:10px;
+}
+/* MENU */
+.menu-img{
+width:100%;
+max-width:500px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+/* HOURS */
+.hours{
+background:var(--tan);
+padding:25px;
+border-radius:8px;
+text-align:center;
+font-size:20px;
+}
+/* LOCATION */
+.location-box{
+margin-top:15px;
+padding:20px;
+border:2px dashed var(--brown);
+text-align:center;
+}
+/* MAP PLACEHOLDER */
+.map{
+margin-top:15px;
+height:350px;
+background:#ddd;
+display:flex;
+align-items:center;
+justify-content:center;
+font-style:italic;
+}
+/* PHONE */
+.phone{
+font-size:22px;
+font-weight:bold;
+margin-top:10px;
+}
+/* FOOTER */
+footer{
+background:var(--brown);
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+/* MOBILE */
+@media(max-width:700px){
+.hero h1{
+font-size:34px;
+}
+nav{
+justify-content:center;
+}
+}
+
+/* NEW STYLES FOR THE LOGO ABOVE ABOUT */
+.logo-above {
+  text-align: center;
+  margin: 30px 20px 10px;  /* spacing around the logo */
+}
+.logo-above img {
+  max-width: 100%;
+  height: auto;
+  max-height: 150px;        /* limits the logo size, adjust as needed */
+  display: inline-block;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Steve B Waterfront Cafe</div>
+<nav>
+<a class="nav-btn" href="#about">About</a>
+<a class="nav-btn" href="#menu">Menu</a>
+<a class="nav-btn" href="#hours">Hours</a>
+<a class="nav-btn" href="#location">Location</a>
+</nav>
+</header>
+<!-- HERO -->
+<div class="hero">
+<h1>Steve B Waterfront Cafe</h1>
+<p>Great food • Cold beer</p>
+</div>
+
+<!-- LOGO ADDED HERE -->
+<div class="logo-above">
+  <img src="unnamed.png" style="border: 5px solid rgb(73, 43, 30);"
+       alt="Steve B Waterfront Cafe Logo">
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+<h2>About Us</h2>
+<p>Welcome to <strong>Steve B Waterfront Cafe</strong>, a relaxed small-town waterfront spot in Fort Myers where locals and visitors come for good times, great meals, and cold drinks.</p>
+<p>We serve classic American favorites including burgers, hot dogs, breakfast plates, and hearty lunches and dinners. Our menu pairs perfectly with an ice-cold beer from the bar.</p>
+<p>Enjoy outdoor seating, a laid-back pub atmosphere, and friendly service whether you're stopping by for breakfast, lunch, dinner, or just a drink.</p>
+<p><em>Great food. Cold beer.</em></p>
+</section>
+<!-- MENU -->
+<section id="menu">
+<h2>Menu</h2>
+<img src="https://s3-media0.fl.yelpcdn.com/bphoto/BOwrjXKKi9t7Tfs-KUHtbg/l.jpg" alt="Restaurant Menu" class="menu-img">
+</section>
+<!-- HOURS -->
+<section id="hours">
+<h2>Hours</h2>
+<div class="hours">
+<p><strong>Open 7 Days a Week</strong></p>
+<p>8:00 AM – 10:00 PM</p>
+</div>
+</section>
+<!-- LOCATION -->
+<section id="location">
+<h2>Location</h2>
+<div class="location-box">
+<p>2015 W 1st St Ste B</p>
+<p>Fort Myers, FL 33901-3112</p>
+<div class="phone">
+📞 +1 239-878-3032
+</div>
+<div class="map">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3566.2126856825184!2d-81.8743805!3d26.6416719!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88db41e89cf75ffd%3A0x949a1c1fa7623fd2!2sSteve%20B%20Waterfront%20Cafe!5e0!3m2!1sen!2sus!4v1773103047429!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</div>
+</section>
+<footer>
+<p>© <span id="year"></span> Steve B Waterfront Cafe. All Rights Reserved.</p>
+</footer>
+<script>
+/* Smooth Scroll */
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener("click", function(e) {
+e.preventDefault();
+document.querySelector(this.getAttribute("href"))
+.scrollIntoView({behavior:"smooth"});
+});
+});
+/* Current Year */
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
